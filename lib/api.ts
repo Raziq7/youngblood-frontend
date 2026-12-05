@@ -1,6 +1,6 @@
 import type { Category, Product, PaginatedProducts } from "./types";
 export const API =
-  process.env.NEXT_PUBLIC_API_URL || "http://localhost:4000/api";
+  process.env.NEXT_PUBLIC_API_URL || "https://youngblood-backend.onrender.com/api";
 const INTERNAL = process.env.API_INTERNAL_URL || API;
 export async function request<T>(
   path: string,

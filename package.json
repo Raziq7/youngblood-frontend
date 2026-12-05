@@ -1,5 +1,5 @@
 {
-  "name": "youngblood-storefront",
+  "name": "youngblood-frontend",
   "version": "1.0.0",
   "private": true,
   "scripts": {
@@ -23,6 +23,6 @@
     "autoprefixer": "^10.4.20",
     "postcss": "^8.4.49",
     "typescript": "^5.7.3",
-    "wrangler": "^4.171.0"
+    "wrangler": "^4.86.0"
   }
 }

@@ -1,0 +1,1 @@
+import Link from 'next/link';export default function NotFound(){return <main className="container-main py-28 text-center"><p className="eyebrow">404 / Not found</p><h1 className="text-6xl font-black mt-5">NOT HERE.</h1><p className="text-gray-500 my-7">This page or product could not be found.</p><Link className="btn-red" href="/shop">Explore products</Link></main>}
